@@ -725,3 +725,7 @@ footer > a:last-child { color: var(--mat-cyan-hi); font: 10px var(--mat-pixel); 
   .project-hero { margin: 16px 8px 0; }
   .project-cover, .case-wrap, .case-section, .journey, .takeaways, .next-project, .project-footer { margin-left: 0; }
 }
+
+@media (max-width: 720px) {
+  .hero-art { display: none; }
+}
